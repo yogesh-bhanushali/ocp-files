@@ -1,0 +1,23 @@
+$TTL 86400
+@   IN  SOA    ns1.aiopsubi.com.  admin.aiopsubi.com. (
+                  2024030101 ; Serial
+                  3600       ; Refresh
+                  1800       ; Retry
+                  604800     ; Expire
+                  86400 )    ; Minimum TTL
+@    IN  NS      ns1.aiopsubi.com.
+
+23 IN PTR bastion.aiopsubi.com.
+111 IN PTR bootstrap.aiopsubi.com.
+112 IN PTR master01.aiopsubi.com.
+113 IN PTR master02.aiopsubi.com.
+114 IN PTR master03.aiopsubi.com.
+120 IN PTR worker01.aiopsubi.com.
+116 IN PTR worker02.aiopsubi.com.
+117 IN PTR worker03.aiopsubi.com.
+121 IN PTR worker04.aiopsubi.com.
+118 IN PTR worker05.aiopsubi.com.
+119 IN PTR worker06.aiopsubi.com.
+24 IN PTR api.ocp4.aiopsubi.com.
+24 IN PTR api-int.ocp4.aiopsubi.com.
+25 IN PTR apps.ocp4.aiopsubi.com.
