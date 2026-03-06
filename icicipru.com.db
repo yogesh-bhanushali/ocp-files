@@ -1,0 +1,23 @@
+$TTL 1D
+@ IN SOA bastion.aiopsubi.com. root.aiopsubi.com. (
+2019022409 ; serial
+3h ; refresh
+15 ; retry
+1w ; expire
+3h ; minimum
+)
+       IN NS bastion.aiopsubi.com.
+api.aiopsubi.com. IN A 192.168.252.24
+api-int.aiopsubi.com. IN A 192.168.252.24
+*.apps.aiopsubi.com. IN A 192.168.252.25
+bootstrap.aiopsubi.com. IN A 192.168.252.107
+bastion.aiopsubi.com. IN A 192.168.252.23
+master01.aiopsubi.com. IN A 192.168.252.4
+master02.aiopsubi.com. IN A 192.168.252.5
+master03.aiopsubi.com. IN A 192.168.252.6
+worker01.aiopsubi.com. IN A 192.168.252.10
+worker02.aiopsubi.com. IN A 192.168.252.11
+worker03.aiopsubi.com. IN A 192.168.252.12
+worker04.aiopsubi.com. IN A 192.168.252.10
+worker05.aiopsubi.com. IN A 192.168.252.11
+worker06.aiopsubi.com. IN A 192.168.252.12
